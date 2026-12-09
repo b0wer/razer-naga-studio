@@ -1,0 +1,35 @@
+# macOS and local editor state
+.DS_Store
+.idea/
+.vscode/
+xcuserdata/
+*.xcuserstate
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Swift and application builds
+.build/
+.swiftpm/
+DerivedData/
+/build-mac/
+build/
+dist/
+*.app/
+*.deb
+*.dmg
+*.pkg
+/Naga-Studio-*.zip
