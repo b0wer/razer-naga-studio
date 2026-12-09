@@ -2,4 +2,4 @@
 layout: guide
 title: Руководство Naga Studio
 ---
-{% include_relative Руководство.md %}
+{% include_relative guide.md %}

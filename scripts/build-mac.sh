@@ -16,7 +16,7 @@ app="$out/dist/Naga Studio.app"
 mkdir -p "$app/Contents/Resources/licenses"
 cp "$root/linux/LICENSE" "$app/Contents/Resources/licenses/Naga-Synapse-GPL-2.txt"
 cp -R "$root/licenses/." "$app/Contents/Resources/licenses/"
-cp "$root/docs/Руководство.md" "$app/Contents/Resources/README.md"
+cp "$root/docs/guide.md" "$app/Contents/Resources/README.md"
 "$python_bin" - "$app/Contents/Info.plist" <<'PY'
 import plistlib, sys
 from pathlib import Path
